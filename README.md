@@ -1,2 +1,2 @@
-# My-first-repo
-this is my first GitHub rep for practicing git commands
+# My First Repo
+This is my first Git and GitHub practice assignment.
