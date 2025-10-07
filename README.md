@@ -6,4 +6,3 @@ Main branch content
 This is my first Git and GitHub practice assignment.
 Conflict branch content
 
-This is a bad change that we'll revert
